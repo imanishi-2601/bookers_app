@@ -1,0 +1,11 @@
+<h1>投稿詳細</h1>
+<h2>タイトル</h2>
+<p><%= @book.title %></p>
+
+<h2>本文</h2>
+<p><%= @book.body %></p>
+
+<div class="action-buttons">
+  <%= link_to "Edit", edit_book_path(@book) %>
+  <%= link_to "Back", books_path %>
+</div>
