@@ -14,7 +14,7 @@ class BooksController < ApplicationController
     # 3. データをデータベースに保存するためのsaveメソッド実行
     if @book.save
       flash[:notice] = "Book was successfully created."
-      redirect_to books_path
+      redirect_to book_path(@book)
     else
       flash[:notice] = "error: Book was not created."
       @books = Book.all
